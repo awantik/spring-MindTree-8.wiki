@@ -59,6 +59,8 @@ All the below checks are happening for the logged in user.
                 .and()
 
 
+###CSRF (Cross-Site Request Forgery)
+* This is an attack which forces an end user to execute unwanted actions on the web applications in which they are currently auenticated.
 
 ###Steps of adding security
 * Create user/password & the roles to which user belongs
